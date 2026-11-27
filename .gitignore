@@ -1,0 +1,6 @@
+tmp_*
+Processed/
+*.pdf
+*.epub
+*.azw3
+*.log
